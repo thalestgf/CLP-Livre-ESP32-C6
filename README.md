@@ -120,7 +120,7 @@ Este projeto é distribuído sob a licença **MIT** (hardware e firmware). Veja 
 ## 📢 Contato e comunidade
 
 - 📺 YouTube: [@thalestgf](https://youtube.com/@thalestgf)
-- 📸 Instagram: [@thales.tgf](https://instagram.com/thalestgf)
+- 📸 Instagram: [@thalestgf](https://instagram.com/thalestgf)
 - 🎓 Cursos: [thalesferreira.com/cursos](https://thalesferreira.com/cursos)
 
 ---
